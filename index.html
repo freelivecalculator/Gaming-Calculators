@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Online Calculators | Health, Finance, Fitness & More | Free Live Calculators</title>
+  <meta name="description" content="Free Live Calculators — 100+ free online calculators for health, finance, fitness, pets, math, education, and more. Verified, accessible, no signup needed. Try them free at freelivecalculators.com.">
+  <meta name="keywords" content="free online calculators, health calculator, finance calculator, fitness calculator, pet calculator, math calculator, free calculator tools, online calculator free, BMI calculator, loan calculator">
+  <link rel="canonical" href="https://freelivecalculators.com/">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; color: #1a1a2e; background: #fff; line-height: 1.7; }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar { background: #1e3a5f; color: rgba(255,255,255,0.75); text-align: center; padding: 0.45rem 1rem; font-size: 0.82rem; }
+    .topbar a { color: #93c5fd; font-weight: 600; }
+    .hero { background: linear-gradient(135deg, #1e3a5f 0%, #1d4ed8 100%); color: #fff; padding: 80px 5% 70px; text-align: center; }
+    .badge { display: inline-block; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); color: #bfdbfe; font-size: 0.78rem; font-weight: 700; padding: 0.3rem 1rem; border-radius: 20px; margin-bottom: 1.4rem; letter-spacing: 0.06em; text-transform: uppercase; }
+    .hero h1 { font-size: clamp(2rem, 4.5vw, 3rem); font-weight: 800; line-height: 1.2; margin-bottom: 1.1rem; }
+    .hero h1 em { font-style: normal; color: #93c5fd; }
+    .hero p { font-size: 1.05rem; color: rgba(255,255,255,0.8); max-width: 580px; margin: 0 auto 2rem; }
+    .hero-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn-white { background: #fff; color: #1d4ed8; padding: 0.85rem 2rem; border-radius: 8px; font-weight: 700; font-size: 1rem; }
+    .btn-ghost { border: 2px solid rgba(255,255,255,0.4); color: #fff; padding: 0.85rem 2rem; border-radius: 8px; font-weight: 700; font-size: 1rem; }
+    .stats { background: #1d4ed8; display: grid; grid-template-columns: repeat(4,1fr); padding: 1.8rem 5%; text-align: center; }
+    .stat { color: #fff; }
+    .stat strong { display: block; font-size: 1.8rem; font-weight: 800; line-height: 1; }
+    .stat span { font-size: 0.8rem; opacity: 0.85; margin-top: 0.2rem; display: block; }
+    main { max-width: 960px; margin: 0 auto; padding: 60px 5%; }
+    section { margin-bottom: 55px; }
+    h2 { font-size: 1.5rem; font-weight: 800; color: #1e3a5f; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 3px solid #2563eb; display: inline-block; }
+    p { color: #44403c; margin-bottom: 0.85rem; }
+    .cat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.2rem; }
+    .cat-card { background: #f0f7ff; border: 1px solid #bfdbfe; border-top: 3px solid #2563eb; border-radius: 8px; padding: 1.3rem; transition: box-shadow .2s, transform .2s; }
+    .cat-card:hover { box-shadow: 0 4px 16px rgba(37,99,235,0.12); transform: translateY(-2px); }
+    .cat-icon { font-size: 1.8rem; margin-bottom: 0.6rem; }
+    .cat-card h3 { font-size: 0.95rem; font-weight: 700; color: #1e3a5f; margin-bottom: 0.3rem; }
+    .cat-card p { font-size: 0.85rem; color: #57534e; margin: 0; }
+    .cat-card a { font-size: 0.82rem; font-weight: 600; color: #2563eb; display: inline-block; margin-top: 0.5rem; }
+    .calc-list { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1rem; }
+    .calc-item { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.75rem 1rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }
+    .calc-item:hover { border-color: #2563eb; }
+    .calc-item .ci { font-size: 1.2rem; flex-shrink: 0; margin-top: 2px; }
+    .calc-item h3 { font-size: 0.9rem; font-weight: 700; color: #1e3a5f; margin-bottom: 0.15rem; }
+    .calc-item p { font-size: 0.82rem; color: #57534e; margin: 0; }
+    .calc-item a { font-size: 0.8rem; font-weight: 600; color: #2563eb; }
+    .check-list { list-style: none; margin-top: 0.5rem; }
+    .check-list li { padding: 0.55rem 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 0.75rem; color: #333; font-size: 0.95rem; align-items: flex-start; }
+    .check-list li::before { content: "✓"; color: #16a34a; font-weight: 800; flex-shrink: 0; margin-top: 2px; }
+    .faq-item { border-bottom: 1px solid #f0f0f0; padding: 0.9rem 0; }
+    .faq-q { font-weight: 700; color: #1e3a5f; margin-bottom: 0.4rem; font-size: 0.95rem; }
+    .faq-a { color: #57534e; font-size: 0.9rem; line-height: 1.65; }
+    .cta { background: linear-gradient(135deg, #1e3a5f, #1d4ed8); color: #fff; border-radius: 14px; padding: 2.5rem; text-align: center; margin-top: 1rem; }
+    .cta h2 { color: #fff; border: none; display: block; font-size: 1.8rem; margin-bottom: 0.75rem; }
+    .cta p { color: rgba(255,255,255,0.8); max-width: 500px; margin: 0 auto 1.5rem; }
+    .cta-btns { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
+    .cta-btns a { display: inline-block; padding: 0.85rem 2rem; border-radius: 8px; font-weight: 700; font-size: 1rem; }
+    .btn-wht { background: #fff; color: #1d4ed8; }
+    .btn-bl { background: #2563eb; color: #fff; border: 2px solid rgba(255,255,255,0.3); }
+    footer { background: #1e3a5f; color: rgba(255,255,255,0.5); text-align: center; padding: 2rem 5%; font-size: 0.83rem; }
+    footer strong { color: #fff; display: block; margin-bottom: 0.4rem; font-size: 0.95rem; }
+    footer a { color: #93c5fd; }
+    @media(max-width:600px) { .stats { grid-template-columns: repeat(2,1fr); } .hero-btns { flex-direction: column; align-items: center; } }
+  </style>
+</head>
+<body>
+<div class="topbar">Free Live Calculators &nbsp;|&nbsp; 100+ Free Online Tools &nbsp;|&nbsp; <a href="https://freelivecalculators.com/">freelivecalculators.com</a></div>
+<div class="hero">
+  <div class="badge">♿ Accessible · Verified · 100% Free · No Signup</div>
+  <h1>Free Online Calculators<br><em>For Everyone</em></h1>
+  <p>100+ accurate, accessible, and completely free online calculators for health, finance, fitness, pets, math, education, and more. Every calculator is personally verified — no ads, no signup required.</p>
+  <div class="hero-btns">
+    <a href="https://freelivecalculators.com/" class="btn-white" target="_blank">Browse All Calculators</a>
+    <a href="https://freelivecalculators.com/sitemap/" class="btn-ghost" target="_blank">View All Tools</a>
+  </div>
+</div>
+<div class="stats">
+  <div class="stat"><strong>100+</strong><span>Free Calculators</span></div>
+  <div class="stat"><strong>12</strong><span>Categories</span></div>
+  <div class="stat"><strong>0</strong><span>Ads or Popups</span></div>
+  <div class="stat"><strong>Free</strong><span>No Signup Needed</span></div>
+</div>
+<main>
+  <section>
+    <h2>About Free Live Calculators</h2>
+    <p>Free Live Calculators is a growing collection of 100+ free online calculator tools covering health, finance, fitness, pets, math, education, engineering, lifestyle, gaming, outdoor, craft, and fashion. Every calculator on the site is personally verified against official standards and built to be accessible to everyone — including keyboard navigation and screen reader support.</p>
+    <p>No ads to click through. No signup required. No paywalls. Just accurate, useful calculator tools that work for everyone, completely free. Visit: <a href="https://freelivecalculators.com/" target="_blank" rel="dofollow"><strong>freelivecalculators.com</strong></a></p>
+  </section>
+
+  <section>
+    <h2>Calculator Categories</h2>
+    <div class="cat-grid">
+      <div class="cat-card"><div class="cat-icon">🩺</div><h3>Health Calculators</h3><p>BMI, calories, hydration, sleep, and more health tools.</p><a href="https://freelivecalculators.com/health/" target="_blank">Browse →</a></div>
+      <div class="cat-card"><div class="cat-icon">💰</div><h3>Finance Calculators</h3><p>Loan, mortgage, investment, tax, and 49+ finance tools.</p><a href="https://freelivecalculators.com/finance/" target="_blank">Browse →</a></div>
+      <div class="cat-card"><div class="cat-icon">🏃</div><h3>Fitness Calculators</h3><p>Macros, TDEE, pace, VO2 max, and more fitness tools.</p><a href="https://freelivecalculators.com/fitness/" target="_blank">Browse →</a></div>
+      <div class="cat-card"><div class="cat-icon">🐾</div><h3>Pet Calculators</h3><p>Dog age, cat weight, pet food, and animal health tools.</p><a href="https://freelivecalculators.com/pet/" target="_blank">Browse →</a></div>
+      <div class="cat-card"><div class="cat-icon">📚</div><h3>Education Calculators</h3><p>Chemistry, physics, math, and 20+ education tools.</p><a href="https://freelivecalculators.com/education/" target="_blank">Browse →</a></div>
+      <div class="cat-card"><div class="cat-icon">⚙️</div><h3>Engineering Calculators</h3><p>Voltage, resistance, torque, and 12+ engineering tools.</p><a href="https://freelivecalculators.com/engineering/" target="_blank">Browse →</a></div>
+      <div class="cat-card"><div class="cat-icon">🏠</div><h3>Home Calculators</h3><p>Paint, flooring, mortgage, and home improvement tools.</p><a href="https://freelivecalculators.com/home/" target="_blank">Browse →</a></div>
+      <div class="cat-card"><div class="cat-icon">🧮</div><h3>Lifestyle Calculators</h3><p>Time, unit conversion, tip, and everyday life tools.</p><a href="https://freelivecalculators.com/lifestyle/" target="_blank">Browse →</a></div>
+      <div class="cat-card"><div class="cat-icon">⛺</div><h3>Outdoor Calculators</h3><p>Hiking, camping, fishing, and outdoor activity tools.</p><a href="https://freelivecalculators.com/outdoor/" target="_blank">Browse →</a></div>
+      <div class="cat-card"><div class="cat-icon">🎮</div><h3>Gaming Calculators</h3><p>DPS, stats, odds, and gaming performance tools.</p><a href="https://freelivecalculators.com/gaming/" target="_blank">Browse →</a></div>
+      <div class="cat-card"><div class="cat-icon">🧶</div><h3>Craft Calculators</h3><p>Quilt, knitting, aspect ratio, and crafting tools.</p><a href="https://freelivecalculators.com/craft/" target="_blank">Browse →</a></div>
+      <div class="cat-card"><div class="cat-icon">👗</div><h3>Fashion Calculators</h3><p>Clothing size, measurements, and fashion tools.</p><a href="https://freelivecalculators.com/fashion/" target="_blank">Browse →</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Popular Free Calculators</h2>
+    <div class="calc-list">
+      <div class="calc-item"><span class="ci">💰</span><div><h3>NPV Calculator</h3><p>Calculate Net Present Value from an initial investment, discount rate, and multiple cash flow periods.</p><a href="https://freelivecalculators.com/npv-calculator/" target="_blank">Use free →</a></div></div>
+      <div class="calc-item"><span class="ci">🧪</span><div><h3>Molarity Calculator</h3><p>Calculate molarity from mass and molar mass, or solve any dilution variable with M1V1 = M2V2.</p><a href="https://freelivecalculators.com/molarity-calculator/" target="_blank">Use free →</a></div></div>
+      <div class="calc-item"><span class="ci">⚡</span><div><h3>Voltage Drop Calculator</h3><p>Calculate voltage drop and percentage for any wire run using the NEC formula — single and three-phase.</p><a href="https://freelivecalculators.com/voltage-drop-calculator/" target="_blank">Use free →</a></div></div>
+      <div class="calc-item"><span class="ci">🚗</span><div><h3>Quarter Mile Calculator</h3><p>Estimate quarter-mile elapsed time and trap speed from weight and horsepower.</p><a href="https://freelivecalculators.com/quarter-mile-calculator/" target="_blank">Use free →</a></div></div>
+      <div class="calc-item"><span class="ci">🧶</span><div><h3>Quilt Fabric Calculator</h3><p>Calculate quilt fabric yardage for top, backing, and binding — get yards per color and binding.</p><a href="https://freelivecalculators.com/quilt-fabric-calculator/" target="_blank">Use free →</a></div></div>
+      <div class="calc-item"><span class="ci">🍽️</span><div><h3>Gratuity Calculator</h3><p>Calculate tip amount, total bill, and per-person split with service-context tipping guidance.</p><a href="https://freelivecalculators.com/gratuity-calculator/" target="_blank">Use free →</a></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why Free Live Calculators</h2>
+    <ul class="check-list">
+      <li>100% free — no signup, no subscription, no hidden fees ever</li>
+      <li>Zero ads — no popups, no banners, no sponsored results cluttering your calculation</li>
+      <li>Fully accessible — keyboard navigation and screen reader support built in</li>
+      <li>Personally verified — every calculator checked against official standards and sources</li>
+      <li>12 categories — health, finance, fitness, pets, education, engineering, and more</li>
+      <li>100+ calculators and growing — new tools added regularly</li>
+      <li>Mobile-friendly — works perfectly on phones, tablets, and desktops</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <div class="faq-q">Are all the calculators on Free Live Calculators really free?</div>
+      <div class="faq-a">Yes — every calculator on <a href="https://freelivecalculators.com/" target="_blank">freelivecalculators.com</a> is completely free to use. No signup, no subscription, no credit card, and no ads to click through.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">How accurate are the calculators?</div>
+      <div class="faq-a">Every calculator is personally verified against official standards, academic sources, and established formulas before publishing. The results are designed to be reliable for real-world use.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Are the calculators accessible for people with disabilities?</div>
+      <div class="faq-a">Yes. Accessibility is a core priority at Free Live Calculators. All tools are built with keyboard navigation and screen reader support so everyone can use them.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">What types of calculators are available?</div>
+      <div class="faq-a">Free Live Calculators covers 12 categories: health, finance, fitness, pets, education, engineering, home, lifestyle, outdoor, gaming, craft, and fashion — with 100+ individual tools and more added regularly.</div>
+    </div>
+  </section>
+
+  <div class="cta">
+    <h2>Try 100+ Free Calculators Now</h2>
+    <p>Accurate, accessible, and completely free. No signup. No ads. Just useful tools for everyone.</p>
+    <div class="cta-btns">
+      <a href="https://freelivecalculators.com/" class="btn-wht" target="_blank">Browse All Calculators</a>
+      <a href="https://freelivecalculators.com/sitemap/" class="btn-bl" target="_blank">View All Tools</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <strong>Free Live Calculators — Free Online Tools for Everyone</strong>
+  <a href="https://freelivecalculators.com/" target="_blank">freelivecalculators.com</a> &nbsp;|&nbsp;
+  Health · Finance · Fitness · Pets · Education · Engineering · and more
+  <br><br>© 2026 Free Live Calculators. Cloud SEO resource page.
+</footer>
+</body>
+</html>
